@@ -21,6 +21,8 @@ This is the Switched On site. It lives in the GitHub repo iptvtv-tech/switchedon
 
 All 12 launch guides are now in the preview, plus guides 13 (What does 'Likely Scam' mean on a text message?, approved 24 Nov 2026), 14 (Recycling an old phone, laptop or TV for free in Ireland, approved 25 Nov 2026), 15 (Does my Irish phone plan work in the UK?, approved 25 Nov 2026), 16 (Which Irish banks support Apple Pay and Google Pay?, approved 25 Nov 2026), 17 (Do new laptops have to charge by USB-C in Ireland?, approved 25 Nov 2026), 18 (Does Starlink work in Ireland?, approved 25 Nov 2026), 19 (Why am I being asked to verify my age online?, approved 25 Nov 2026), 20 (Which Irish networks support WiFi Calling?, approved 25 Nov 2026), 21 (Will my Irish phone work in the USA?, approved 25 Nov 2026), 22 (What is Ireland's Government Digital Wallet?, approved 25 Nov 2026), 23 (Is Apple Intelligence available in Ireland?, approved 25 Nov 2026), 24 (Buying a refurbished phone or laptop in Ireland, approved 25 Nov 2026), 25 (Lost or stolen phone in Ireland: what to do, approved 25 Nov 2026), 26 (Poor mobile signal at home? Your options in Ireland, approved 25 Nov 2026), 27 (Parental controls on Irish broadband and phones, approved 25 Nov 2026), 28 (Scam calls in Ireland: how to spot, block and report them, approved 25 Nov 2026) and 29 (5G home broadband in Ireland: how it works and what it costs, approved 26 Nov 2026) to publish after launch. New guides are added to `_guides/<topic>/` as each one is approved, each with its own social card.
 
+After launch: guide 30 (Right to repair in Ireland: what makers must fix, approved 8 Dec 2026), the first guide added after launch. It came with an update to guide 12 (Your rights when tech is faulty), which now points to it.
+
 ## Content checks (24 Nov 2026)
 
 `_tools/check_content.rb` checks the site against its hard rules. Run it from this folder:
@@ -230,6 +232,7 @@ Then the rest:
 | How to switch broadband provider | The planned right to leave a contract after an in-contract price rise, once it becomes law |
 | Will a phone bought abroad work in Ireland? | 3G switch-off dates; Revenue's €430 allowance |
 | Your rights when tech is faulty | CCPC pages carry no updated date, so re-read them in full |
+| Right to repair in Ireland | Whether more products join the list (laptops weren't on it on 8 Dec 2026); the CCPC's consumer and business pages (no updated date, so re-read them in full); the Department of Enterprise's page; RepairMyStuff.ie's coverage |
 | Recycling an old phone, laptop or TV | Apple's and Google's erase steps; the counties WEEE Ireland and ERP Ireland cover |
 | Which Irish banks support Apple Pay and Google Pay? | Which cards each bank's Apple Pay and Google Pay pages cover; Apple's and Google's Irish lists (Google's needs a browser, and it left out Bank of Ireland, PTSB and An Post on 25 Nov 2026) |
 | Do new laptops have to charge by USB-C in Ireland? | Whether the Commission's report due by 28 Dec 2026 changes the without-a-charger rule or extends it to cables; ComReg's and the Commission's common charger pages |

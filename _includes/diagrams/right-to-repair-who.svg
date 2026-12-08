@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 605" aria-hidden="true" focusable="false"><defs><marker id="dg-arrow-repair" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5B6470"/></marker></defs><rect x="1" y="1" width="358" height="62" rx="12" fill="#FFFFFF" stroke="#7C8682" stroke-width="1.5"/>
+<text x="180.0" y="27" font-family="'Space Grotesk',system-ui,sans-serif" font-size="16" font-weight="700" fill="#14181F" text-anchor="middle">Something’s gone wrong?</text>
+<text x="180.0" y="48" font-family="'Inter',system-ui,sans-serif" font-size="13.5" font-weight="400" fill="#5B6470" text-anchor="middle">with a phone, tablet, TV or appliance</text>
+<line x1="83.5" y1="63" x2="83.5" y2="92" stroke="#5B6470" stroke-width="1.5" marker-end="url(#dg-arrow-repair)"/>
+<rect x="1" y="94" width="165" height="110" rx="12" fill="#F3F5F4" stroke="#0A5C43" stroke-width="1.5"/>
+<text x="83.5" y="127" font-family="'Inter',system-ui,sans-serif" font-size="14" font-weight="600" fill="#14181F" text-anchor="middle">Faulty from the</text>
+<text x="83.5" y="146" font-family="'Inter',system-ui,sans-serif" font-size="14" font-weight="600" fill="#14181F" text-anchor="middle">start, and the shop</text>
+<text x="83.5" y="165" font-family="'Inter',system-ui,sans-serif" font-size="14" font-weight="600" fill="#14181F" text-anchor="middle">still responsible?</text>
+<line x1="166" y1="149" x2="192" y2="149" stroke="#5B6470" stroke-width="1.5" marker-end="url(#dg-arrow-repair)"/>
+<text x="180.0" y="141" font-family="'Inter',system-ui,sans-serif" font-size="12.5" font-weight="600" fill="#0A5C43" text-anchor="middle">Yes</text>
+<rect x="194" y="94" width="165" height="110" rx="12" fill="#E7F2EF" stroke="#0E7C5A" stroke-width="1.5"/>
+<text x="207" y="118" font-family="'Space Grotesk',system-ui,sans-serif" font-size="15.5" font-weight="700" fill="#0A5C43">Go to the shop</text>
+<text x="207" y="140" font-family="'Inter',system-ui,sans-serif" font-size="13" font-weight="400" fill="#14181F">It may owe you a</text>
+<text x="207" y="157" font-family="'Inter',system-ui,sans-serif" font-size="13" font-weight="400" fill="#14181F">free repair, a</text>
+<text x="207" y="174" font-family="'Inter',system-ui,sans-serif" font-size="13" font-weight="400" fill="#14181F">replacement or a</text>
+<text x="207" y="191" font-family="'Inter',system-ui,sans-serif" font-size="13" font-weight="400" fill="#14181F">refund.</text>
+<line x1="83.5" y1="204" x2="83.5" y2="233" stroke="#5B6470" stroke-width="1.5" marker-end="url(#dg-arrow-repair)"/>
+<text x="92.5" y="223" font-family="'Inter',system-ui,sans-serif" font-size="12.5" font-weight="600" fill="#0A5C43">No</text>
+<rect x="1" y="235" width="358" height="62" rx="12" fill="#FFFFFF" stroke="#7C8682" stroke-width="1.5"/>
+<text x="180.0" y="261" font-family="'Space Grotesk',system-ui,sans-serif" font-size="15" font-weight="700" fill="#14181F" text-anchor="middle">Wear and tear, an accident, or</text>
+<text x="180.0" y="281" font-family="'Space Grotesk',system-ui,sans-serif" font-size="15" font-weight="700" fill="#14181F" text-anchor="middle">the shop’s time has run out</text>
+<line x1="180.0" y1="297" x2="180.0" y2="325" stroke="#5B6470" stroke-width="1.5" marker-end="url(#dg-arrow-repair)"/>
+<rect x="1" y="327" width="358" height="62" rx="12" fill="#F3F5F4" stroke="#0A5C43" stroke-width="1.5"/>
+<text x="180.0" y="352" font-family="'Inter',system-ui,sans-serif" font-size="15" font-weight="600" fill="#14181F" text-anchor="middle">On the right to repair list?</text>
+<text x="180.0" y="373" font-family="'Inter',system-ui,sans-serif" font-size="12.5" font-weight="400" fill="#5B6470" text-anchor="middle">Phones, tablets, TVs, some appliances and more</text>
+<line x1="83.5" y1="389" x2="83.5" y2="419" stroke="#5B6470" stroke-width="1.5" marker-end="url(#dg-arrow-repair)"/>
+<text x="92.5" y="409" font-family="'Inter',system-ui,sans-serif" font-size="12.5" font-weight="600" fill="#0A5C43">Yes</text>
+<line x1="276.5" y1="389" x2="276.5" y2="419" stroke="#5B6470" stroke-width="1.5" marker-end="url(#dg-arrow-repair)"/>
+<text x="285.5" y="409" font-family="'Inter',system-ui,sans-serif" font-size="12.5" font-weight="600" fill="#0A5C43">No</text>
+<rect x="1" y="421" width="165" height="112" rx="12" fill="#E7F2EF" stroke="#0E7C5A" stroke-width="1.5"/>
+<text x="14" y="445" font-family="'Space Grotesk',system-ui,sans-serif" font-size="15.5" font-weight="700" fill="#0A5C43">Ask the maker</text>
+<text x="14" y="467" font-family="'Inter',system-ui,sans-serif" font-size="13" font-weight="400" fill="#14181F">Ask for a quote</text>
+<text x="14" y="484" font-family="'Inter',system-ui,sans-serif" font-size="13" font-weight="400" fill="#14181F">first. The price</text>
+<text x="14" y="501" font-family="'Inter',system-ui,sans-serif" font-size="13" font-weight="400" fill="#14181F">must be reasonable.</text>
+<rect x="194" y="421" width="165" height="112" rx="12" fill="#E7F2EF" stroke="#0E7C5A" stroke-width="1.5"/>
+<text x="207" y="445" font-family="'Space Grotesk',system-ui,sans-serif" font-size="15.5" font-weight="700" fill="#0A5C43">Another repairer</text>
+<text x="207" y="467" font-family="'Inter',system-ui,sans-serif" font-size="13" font-weight="400" fill="#14181F">Find one near you</text>
+<text x="207" y="484" font-family="'Inter',system-ui,sans-serif" font-size="13" font-weight="400" fill="#14181F">on RepairMyStuff.ie,</text>
+<text x="207" y="501" font-family="'Inter',system-ui,sans-serif" font-size="13" font-weight="400" fill="#14181F">a free directory.</text>
+<rect x="1" y="547" width="358" height="56" rx="12" fill="#FFFFFF" stroke="#7C8682" stroke-width="1.5"/>
+<text x="180.0" y="571" font-family="'Inter',system-ui,sans-serif" font-size="13.5" font-weight="600" fill="#14181F" text-anchor="middle">You can always choose an independent</text>
+<text x="180.0" y="589" font-family="'Inter',system-ui,sans-serif" font-size="13.5" font-weight="600" fill="#14181F" text-anchor="middle">repairer instead of the maker.</text></svg>

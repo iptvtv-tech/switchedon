@@ -6,8 +6,8 @@ topic: buying
 format: guide
 popular: true
 image: /assets/social/faulty-tech-rights.png
-last_checked: 2026-11-26
-last_modified_at: 2026-11-26   # keep the same as last_checked: the "updated" date Google and the sitemap see
+last_checked: 2026-12-08
+last_modified_at: 2026-12-08   # keep the same as last_checked: the "updated" date Google and the sitemap see
 date: 2026-11-27   # published: launch day
 approved: 2026-11-23   # approved by John Paul; re-check every source in the week before launch
 key_points:
@@ -15,35 +15,41 @@ key_points:
   - "After that, choose a repair or a replacement, and get a refund or money off if it fails."
   - "The shop you bought from is responsible, not the manufacturer."
   - "You have up to six years, warranty or not."
+changes:
+  - date: 2026-12-08
+    what: "added the makers' new duty to repair phones, tablets, TVs and some appliances"
 related:   # up to three next reads, by guide address; related.html shows them above Sources
   - /buying/refurbished-phone-laptop/
+  - /buying/right-to-repair/
   - /buying/uk-shop-vat-customs/
-  - /buying/recycle-old-tech/
 sources:
   - title: "CCPC: Faulty goods"
     url: "https://www.ccpc.ie/consumer-advice/faulty-products-and-goods"
-    checked: 2026-11-26
+    checked: 2026-12-08
   - title: "CCPC: Faulty goods FAQs"
     url: "https://www.ccpc.ie/consumer-advice/faulty-products-and-goods/faulty-goods-faqs"
-    checked: 2026-11-26
+    checked: 2026-12-08
   - title: "CCPC: Repairs and replacements"
     url: "https://ccpc.ie/consumer-advice/faulty-products-and-goods/repairs-and-replacements"
-    checked: 2026-11-26
+    checked: 2026-12-08
+  - title: "CCPC: EU Right to Repair Directive"
+    url: "https://www.ccpc.ie/consumer-advice/consumer-rights/spare-parts-and-repairs"
+    checked: 2026-12-08
   - title: "CCPC: Guarantees and warranties"
     url: "https://www.ccpc.ie/consumer-advice/consumer-rights/buying-goods/guarantees-and-warranties"
-    checked: 2026-11-26
+    checked: 2026-12-08
   - title: "CCPC: Buying in the EU"
     url: "https://www.ccpc.ie/consumer-advice/consumer-rights/buying-goods/buying-in-the-eu"
-    checked: 2026-11-26
+    checked: 2026-12-08
   - title: "CCPC: Buying outside the EU"
     url: "https://www.ccpc.ie/consumer-advice/consumer-rights/buying-goods/buying-outside-the-eu"
-    checked: 2026-11-26
+    checked: 2026-12-08
   - title: "CCPC: Disputed card transactions (chargeback)"
     url: "https://www.ccpc.ie/consumer-advice/consumer-rights/buying-goods/disputed-card-transactions-chargeback"
-    checked: 2026-11-26
+    checked: 2026-12-08
   - title: "Courts Service: About small claims"
     url: "https://courts.ie/guides/about-small-claim"
-    checked: 2026-11-26
+    checked: 2026-12-08
 ---
 
 If a phone, laptop or other gadget turns out to be faulty within 30 days of getting it, you can hand it back for a full refund. After that, the seller has to repair or replace it, and give you a refund or money off if that doesn't work, for up to six years.
@@ -95,7 +101,7 @@ For the first 12 months, the fault is presumed to have been there from the start
 
 ## What isn't covered
 
-These rights cover faults, not damage. Problems caused by misuse, accidental damage or normal wear and tear aren't covered. Items bought before 29 November 2022 come under the older law, so the rules above may not apply to them.
+These rights cover faults, not damage. Problems caused by misuse, accidental damage or normal wear and tear aren't covered. But since 31 July 2026, the makers of phones, tablets, TVs and some other products must offer to repair them even then, though it doesn't have to be free: see [Right to repair in Ireland: what makers must fix]({{ '/buying/right-to-repair/' | relative_url }}). Items bought before 29 November 2022 come under the older law, so the rules above may not apply to them.
 
 ## How to make a claim
 
