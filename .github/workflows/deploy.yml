@@ -1,6 +1,6 @@
 # Switched On: check and deploy.
-# Every push to main builds the site, runs the content checks on the source files and on the
-# built pages, and publishes to GitHub Pages only if every check passes. A failed check stops
+# Every push to main builds the site and its search index (Pagefind), runs the content checks
+# on the source files and on the built pages, and publishes to GitHub Pages only if every check passes. A failed check stops
 # the deploy, so the live site doesn't change. Pull requests run the same build and checks,
 # but never publish.
 name: Check and deploy
@@ -42,8 +42,15 @@ jobs:
         env:
           JEKYLL_ENV: production
 
+      # Site search: Pagefind reads the built guides (only their data-pagefind-body text) and writes
+      # the index and its search box files to _site/pagefind/. Pinned version; the search runs in the
+      # reader's browser, from switchedon.ie only. Runs before the built-page checks, so they can
+      # confirm every guide is in the index (--search).
+      - name: Build the site search
+        run: npx --yes pagefind@1.6.0 --site _site
+
       - name: Check the built pages
-        run: ruby _tools/check_content.rb --site _site --baseurl "${{ steps.pages.outputs.base_path }}"
+        run: ruby _tools/check_content.rb --site _site --baseurl "${{ steps.pages.outputs.base_path }}" --search
 
       - if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v5

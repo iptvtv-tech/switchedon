@@ -1,0 +1,20 @@
+---
+title: "Search the guides"
+permalink: /search/
+description: "Search every Switched On guide to phones, broadband, computers, apps and buying tech in Ireland."
+search: true   # head.html loads Pagefind's files on this page only; the deploy builds them into /pagefind/
+---
+<p class="answer">Type a word or two, such as eSIM, Starlink or customs charges, and the guides that match show up as you type.</p>
+<div class="search-ui">
+  <pagefind-config base-url="{{ '/' | relative_url }}" excerpt-ellipsis="…"></pagefind-config>
+  <pagefind-input placeholder="Search {{ site.guides | size }} guides"></pagefind-input>
+  <p class="search-off">Search isn't working on this page right now. You'll find every guide on its topic page, listed below.</p>
+  <pagefind-summary></pagefind-summary>
+  <pagefind-results></pagefind-results>
+</div>
+<h2>Or browse by topic</h2>
+<ul class="search-topics">
+{%- for t in site.data.topics %}
+  <li><a href="{{ '/' | append: t.slug | append: '/' | relative_url }}">{{ t.name }}</a></li>
+{%- endfor %}
+</ul>

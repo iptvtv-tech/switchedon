@@ -16,4 +16,6 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;700&amp;display=swap">
 {% else %}<link rel="stylesheet" href="{{ '/assets/css/fonts.css' | relative_url }}">
+{% endif %}{% if page.search %}<link rel="stylesheet" href="{{ '/pagefind/pagefind-component-ui.css' | relative_url }}">
+<script type="module" src="{{ '/pagefind/pagefind-component-ui.js' | relative_url }}"></script>
 {% endif %}<link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">

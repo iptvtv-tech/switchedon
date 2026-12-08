@@ -63,10 +63,11 @@ The deploy runs both commands and stops if either reports an error (see Deploy).
 
 1. checks the source files (`ruby _tools/check_content.rb`)
 2. builds the site with the same gems GitHub Pages uses (`bundle exec jekyll build`)
-3. checks the built pages (`--site _site`)
-4. publishes to GitHub Pages, only if all three passed. A failed check stops the deploy, so the live site doesn't change
+3. builds the site search with Pagefind (see Site search below)
+4. checks the built pages (`--site _site --search`)
+5. publishes to GitHub Pages, only if all of that passed. A failed check stops the deploy, so the live site doesn't change
 
-Pull requests run steps 1 to 3 and never publish. The Actions tab has a "Run workflow" button to run it again by hand.
+Pull requests run steps 1 to 4 and never publish. The Actions tab has a "Run workflow" button to run it again by hand.
 
 Before the custom domain is set, GitHub serves the site at https://iptvtv-tech.github.io/switchedon/, under the base path `/switchedon`. The workflow takes the base path from GitHub (`actions/configure-pages`) and passes it to the build and to the checks (`--baseurl`), so every link works at either address; once switchedon.ie is set, the base path is empty. Every link in a template or guide goes through `relative_url` for this reason, and the built-page check fails a link without the base path.
 
@@ -194,6 +195,16 @@ Guides print as a clean article (the print rules are at the end of `assets/css/m
 In the preview the feed is built (so the checks can test it) but nothing links to it. Once `preview_mode` is false, every page's head has a feed link that feed readers find on their own, and the footer shows "RSS feed". After launch, paste https://switchedon.ie/feed.xml into the W3C feed validator (validator.w3.org/feed) once.
 
 The checks fail a build with no feed.xml, a feed that isn't valid XML or doesn't start with `<?xml`, a guide missing or listed twice, an entry without a summary, or a link with a query string or tracking. After launch they also fail a page with no feed link in its head.
+
+## Site search (built 8 Dec 2026)
+
+The Search page (/search/, linked as "Search" in the header) searches the guides with [Pagefind](https://pagefind.app/). There's no search server: at deploy, Pagefind reads the built guides and writes a search index into `_site/pagefind/`, and the search runs in the reader's browser, loading only files from switchedon.ie. Nothing is stored in the browser and no cookies are set; the Privacy page says the words people search for aren't sent anywhere.
+
+- **What's searched:** each guide's own text and title. The guide layout marks the guide text with `data-pagefind-body`, so menus, footers, Sources, Related guides and every other page are left out. Diagrams are skipped too (`data-pagefind-ignore` in `figure.html`), as their labels repeat the guide text; their captions are kept.
+- **The version is pinned** in the deploy workflow (`npx --yes pagefind@1.6.0`, Pagefind's latest on 8 Dec 2026). To move to a newer one, change the number there and try the search page after the deploy.
+- **The look:** Pagefind's own search box and results (its Component UI), in the site's fonts and colours, set with its `--pf-` variables in `assets/css/main.css`. The search page loads Pagefind's two files only on that page (`search: true` in its front matter).
+- **The checks** fail a guide that isn't marked for search, any other page that is, a missing search page, and (in the deploy, with `--search`) an index that doesn't hold every guide or is missing Pagefind's files. Pagefind's script is served from the site, so the rule that only GoatCounter may load from another site is unchanged.
+- **On your PC:** `bundle exec jekyll serve` doesn't run Pagefind, so after 2 seconds the search page says search isn't working and points to the topic pages. That's expected. To try search locally, install Node.js, then run `bundle exec jekyll build` followed by `npx pagefind@1.6.0 --site _site --serve`, and open the address it prints.
 
 ## Re-checks (plan written 25 Nov 2026)
 

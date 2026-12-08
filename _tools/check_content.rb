@@ -8,6 +8,9 @@
 #   ruby _tools/check_content.rb --site _site  also checks the built pages (after jekyll build or serve)
 #   ... --site _site --baseurl /switchedon     the same, for a build made with that base path (GitHub's
 #                                              github.io address before the custom domain is set)
+#   ... --site _site --search                  also requires the site search files (Pagefind, in _site/pagefind/).
+#                                              The deploy runs Pagefind first and always passes --search; a local
+#                                              build has no search files, so without --search they're skipped
 #
 # ERROR = breaks a hard rule. The script ends with exit code 1, so a GitHub Actions deploy stops.
 # WARN  = worth a look, but doesn't stop anything.
@@ -478,10 +481,17 @@ site_dir = ARGV.include?("--site") ? ARGV[ARGV.index("--site") + 1] : nil
 # --baseurl: the base path the site was built with ("" for switchedon.ie). Internal links must start with it.
 base_path = ARGV.include?("--baseurl") ? ARGV[ARGV.index("--baseurl") + 1].to_s.chomp("/") : ""
 built_pages = 0
+search_required = ARGV.include?("--search")
 if site_dir
   abort "No built site at #{site_dir}. Run bundle exec jekyll build first." unless Dir.exist?(site_dir)
   html_files = Dir.glob(File.join(site_dir, "**", "*.html")).sort
   built_pages = html_files.size
+  guide_files = guides.map { |g| g.sub(%r{\A_guides/}, "").sub(/\.md\z/, "/index.html") }
+  search_dir = File.join(site_dir, "pagefind")
+  search_built = File.directory?(search_dir)
+  if !search_built && !search_required
+    warn_("pagefind/", "no site search files in this build (normal in a local build: the deploy runs Pagefind), so the search page's links to them weren't checked")
+  end
 
   exists = lambda do |href|
     path = href.split(/[?#]/).first.to_s
@@ -501,7 +511,13 @@ if site_dir
 
     # Internal links and assets must exist
     html.scan(/(?:href|src)=["'](\/[^"'\/][^"']*|\/)["']/).flatten.uniq.each do |href|
+      next if !search_built && !search_required && href.start_with?("#{base_path}/pagefind/")
       err(rel, "links to #{href}, which doesn't exist") unless exists.call(href)
+    end
+
+    # Site search indexes the guides only: no other page carries data-pagefind-body
+    if html.include?("data-pagefind-body") && !guide_files.include?(rel)
+      err(rel, "is marked for site search (data-pagefind-body), but only guides are searched")
     end
 
     # Paid links must be labelled and marked
@@ -536,6 +552,7 @@ if site_dir
     err(where, "has no \"Drafted with AI help\" link") unless html.include?("Drafted with AI help")
     err(where, "has no Sources section") unless html =~ /<h2[^>]*>\s*Sources\s*</
     err(where, "has no social card (og:image)") unless html.include?('property="og:image"')
+    err(where, "isn't marked for site search: the guide layout's content needs data-pagefind-body") unless html.include?("data-pagefind-body")
     html.scan(/<figure class="diagram">(.*?)<\/figure>/m).each do |(fig)|
       err(where, "has a diagram without alt text") unless fig =~ /role="img" aria-label="[^"]{40,}"/
       err(where, "has a diagram without a caption") unless fig =~ /<figcaption>\s*[^<\s]/
@@ -548,6 +565,28 @@ if site_dir
     end
     if !PREVIEW && html.include?("noindex")
       err(where, "tells search engines not to index it, but preview mode is off")
+    end
+  end
+
+  # Site search: the search page, and (with --search, as in the deploy) Pagefind's files holding every guide
+  search_page = File.join(site_dir, "search", "index.html")
+  if !File.exist?(search_page)
+    err("search/", "wasn't built: the header's Search link needs it")
+  elsif !read(search_page).include?("<pagefind-input")
+    err("search/", "has no search box (<pagefind-input>)")
+  end
+  if search_required
+    entry_file = File.join(search_dir, "pagefind-entry.json")
+    if !File.exist?(entry_file)
+      err("pagefind/", "no search index: Pagefind didn't run, or didn't write to #{search_dir}")
+    else
+      require "json"
+      entry = JSON.parse(read(entry_file)) rescue {}
+      indexed = (entry["languages"] || {}).values.sum { |l| l["page_count"].to_i }
+      err("pagefind/", "the search index holds #{indexed} pages but there are #{guides.size} guides") unless indexed == guides.size
+      %w[pagefind-component-ui.js pagefind-component-ui.css].each do |f|
+        err("pagefind/", "#{f} is missing: the search page needs it") unless File.exist?(File.join(search_dir, f))
+      end
     end
   end
 

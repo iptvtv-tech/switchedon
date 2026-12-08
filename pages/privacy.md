@@ -28,6 +28,7 @@ Switched On is run by John Paul Cunningham, Windgap, Co. Kilkenny, Ireland, who 
 - No cookies, so there's no cookie banner.
 - No advertising, no Google Analytics and no tracking across other sites.
 - Our fonts are stored on our own site, so loading a page doesn't contact Google.
+- Search runs in your browser. It loads parts of the search index from our site, but the words you search for aren't sent to us or anyone else.
 - We never sell or share your details for marketing.
 
 ## Who else handles your data
@@ -61,4 +62,4 @@ Our guides link to the sources they're based on, such as ComReg, Revenue and the
 
 If we change how we use your information, we'll update this page and the date below.
 
-Last updated: 24 November 2026.
+Last updated: 8 December 2026.
