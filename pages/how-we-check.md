@@ -27,4 +27,6 @@ Each guide is checked again at least every three months, and sooner when a price
 
 Spotted something wrong? Email [{{ site.email }}](mailto:{{ site.email }}) and tell us the page and what's out of date. We fix errors within two working days.
 
-**Corrections log:** none yet. Each correction will be listed here with its date and what changed.
+**Corrections log:**
+
+- **9 December 2026:** [Parental controls on Irish broadband and phones]({{ '/broadband/parental-controls/' | relative_url }}). A reader told us Sky Broadband Shield is only available in the UK. Sky Ireland's own page says it comes with Sky broadband, but Sky's help for it is for UK customers, so the guide no longer says Sky's controls work here and asks Sky customers to check with Sky.
