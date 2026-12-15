@@ -5,11 +5,14 @@ summary: "When the €3 duty, VAT and €2 handling fee apply, how to tell where
 topic: buying
 format: quick-answer
 image: /assets/social/temu-shein-aliexpress-customs.png
-last_checked: 2026-12-08
-last_modified_at: 2026-12-08   # keep the same as last_checked: the "updated" date Google and the sitemap see
+last_checked: 2026-12-15
+last_modified_at: 2026-12-15   # keep the same as last_checked: the "updated" date Google and the sitemap see
 date: 2026-12-08   # published: the day it went live
 prices_checked: 2026-12-08   # the date the charges below were read; price-date.html shows it
 approved: 2026-12-08   # approved by John Paul
+changes:
+  - date: 2026-12-15
+    what: "added that An Post doesn't refund VAT or customs charges on goods sent back after delivery"
 no_diagram: "The charges fit the quick-answer box, and the flow chart in the UK shop guide already shows paying at checkout or on delivery."
 verdict:
   answer: "Yes, if your order ships from outside the EU"
@@ -31,34 +34,34 @@ related:   # up to three next reads, by guide address; related.html shows them a
 sources:
   - title: "Revenue: Buying goods online from outside the EU (press release, 19 Nov 2026)"
     url: "https://www.revenue.ie/en/corporate/press-office/press-releases/2026/pr-111926-buying-goods-online.aspx"
-    checked: 2026-12-08
+    checked: 2026-12-15
   - title: "Revenue: Union Handling Fee (press release, 29 Sep 2026)"
     url: "https://www.revenue.ie/en/corporate/press-office/press-releases/2026/pr-092926-handling-fee.aspx"
-    checked: 2026-12-08
+    checked: 2026-12-15
   - title: "Revenue: New customs rules for goods from outside the EU (press release, 28 May 2026)"
     url: "https://www.revenue.ie/en/corporate/press-office/press-releases/2026/pr-052826-customs-rules.aspx"
-    checked: 2026-12-08
+    checked: 2026-12-15
   - title: "Revenue: Removal of the de minimis relief, FAQs (June 2026, PDF)"
     url: "https://www.revenue.ie/en/customs/documents/de-minimis-removal-faqs.pdf"
-    checked: 2026-12-08
+    checked: 2026-12-15
   - title: "Revenue: Buying goods from outside the EU"
     url: "https://revenue.ie/en/customs/individuals/buying-online-personal/outside-eu.aspx"
-    checked: 2026-12-08
+    checked: 2026-12-15
   - title: "Revenue: Removal of the de minimis relief, refunds"
     url: "https://www.revenue.ie/en/customs/individuals/relief-low-value-consignments/refund.aspx"
-    checked: 2026-12-08
+    checked: 2026-12-15
   - title: "Revenue: Refund of customs duty and VAT"
     url: "https://revenue.ie/en/customs/individuals/buying-online-personal/claim-refund.aspx"
-    checked: 2026-12-08
+    checked: 2026-12-15
   - title: "CCPC: EU customs charges for online orders outside the EU"
     url: "https://www.ccpc.ie/consumer-advice/consumer-rights/buying-goods/buying-outside-the-eu/new-customs-charges-for-online-orders"
-    checked: 2026-12-08
+    checked: 2026-12-15
   - title: "CCPC: Buying outside the EU"
     url: "https://www.ccpc.ie/consumer-advice/consumer-rights/buying-goods/buying-outside-the-eu"
-    checked: 2026-12-08
+    checked: 2026-12-15
   - title: "An Post: Customs information"
     url: "https://www.anpost.com/Post-Parcels/Receiving/Customs-Information"
-    checked: 2026-12-08
+    checked: 2026-12-15
 ---
 
 Yes, if your order is sent from outside the EU. You pay VAT and a €3 customs duty for each different item in a parcel worth €150 or less, and a €2 handling fee per item can be passed on to you.
@@ -105,7 +108,7 @@ Watch out for fake texts and emails. Revenue never texts or emails asking for cu
 
 ## Sending it back
 
-If you change your mind and send it back, the €3 duty isn't refunded. Some sellers refund the VAT when you return an item, but many don't, so check the returns policy before you order. The handling fee isn't refunded, and the delivery company's administration fee usually isn't either.
+If you change your mind and send it back, the €3 duty isn't refunded. Some sellers refund the VAT when you return an item, but many don't, so check the returns policy before you order. The handling fee isn't refunded, and the delivery company's administration fee usually isn't either. An Post says it doesn't refund VAT or customs charges on goods sent back after they've been delivered.
 
 If the item is faulty, you may get the duty and VAT back. Contact the platform or seller first, then the courier or postal company that dealt with customs for you: Revenue doesn't pay refunds to consumers directly. The handling fee isn't refunded, even for faulty goods.
 
